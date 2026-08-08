@@ -1,78 +1,70 @@
 # PluginSnatch
 
-A Windows desktop app for searching audio plugins and software across multiple sources, resolving download links, and investigating site behavior with an embedded browser.
+**Search & download VST plugins from multiple sites at the same time.**
 
-Built with **WPF**, **.NET 10**, and **WebView2**.
-
-## Screenshots
-
-### Multi-source search
-Search one query across FileCR, Appstorrent.ru, 4download.net, and G-MEH — with per-source toggles and combined results.
+PluginSnatch is a free Windows app that lets you search for audio plugins in one place instead of jumping between websites. Type what you need — like *Serum* or *Kontakt* — and see results from several sources side by side. When you find something, grab the download links right inside the app.
 
 ![Multi-source plugin search](src/PluginSnatch.App/Assets/Main.png)
 
-### Download link resolution
-Expand any result to fetch direct mirrors (torrent, MediaFire, Google Drive, etc.) without opening each site manually.
+---
+
+## What can it do?
+
+- **Search everywhere at once** — one search bar, multiple plugin sites
+- **Pick your sources** — turn FileCR, 4download.net, Appstorrent.ru, or G-MEH on or off
+- **Get download links** — open a result and see mirrors (torrent, MediaFire, Google Drive, and more)
+- **Open the original page** — jump to the source site if you want to read more first
+- **Works on Windows & Mac plugins** — results show which platform each plugin is for
+
+---
+
+## How to use it
+
+### 1. Search
+Type a plugin name in the search bar and hit **Search**. Results from all enabled sources appear in one list.
+
+### 2. Download
+Click **Download** on any result. PluginSnatch fetches the available links for you — no need to click through ads or wait on each site separately.
 
 ![Download links for a plugin](src/PluginSnatch.App/Assets/Download.png)
 
-### Site investigator
-Debug sources with the built-in browser, network capture, and session logging.
+Use **Copy** to save a link, or **Open** to launch it in your browser.
 
-![Investigator tab with event log](src/PluginSnatch.App/Assets/Investigator.png)
+### 3. Choose your sources
+Use the sidebar to enable or disable sites. Only the sources you have checked will be searched.
 
-## Features
+Supported sites:
+- **FileCR**
+- **4download.net**
+- **Appstorrent.ru**
+- **G-MEH**
 
-- **Multi-source search** — FileCR, Appstorrent.ru, 4download.net, G-MEH
-- **Download link resolution** — fetch direct mirror links from result pages without manual clicking
-- **Site investigator** — embedded browser with network capture and session logging for debugging sources
-- **Modern UI** — dark glass-style interface with per-source theming
+---
+
+## Investigator (optional)
+
+The **Investigator** tab is there if you want to dig deeper — browse a site inside the app and see what happens behind the scenes. Most people can stick to the **Search** tab.
+
+![Investigator tab](src/PluginSnatch.App/Assets/Investigator.png)
+
+---
 
 ## Requirements
 
-- Windows 10/11
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (usually preinstalled on Windows 11)
+- **Windows 10 or 11**
 
-## Build & run
+That’s it. No account needed.
 
-```powershell
-git clone https://github.com/ZynthZWorkZ/PluginSnatch.git
-cd PluginSnatch
-dotnet run --project src/PluginSnatch.App/PluginSnatch.App.csproj
-```
-
-## Publish (single-file)
-
-```powershell
-dotnet publish src/PluginSnatch.App/PluginSnatch.App.csproj `
-  -c Release -r win-x64 --self-contained true `
-  /p:PublishSingleFile=true `
-  /p:IncludeNativeLibrariesForSelfExtract=true `
-  /p:PublishReadyToRun=true
-```
-
-Output: `src/PluginSnatch.App/bin/Release/net10.0-windows/win-x64/publish/`
-
-The `Assets/Extensions/` folder is copied next to the executable and is required at runtime for WebView2 extension loading.
-
-## Project structure
-
-```
-PluginSnatch/
-├── PluginSnatch.slnx
-└── src/
-    ├── PluginSnatch.App/       # WPF UI, WebView2, view models
-    ├── PluginSnatch.Core/      # Search aggregator, shared models
-    └── PluginSnatch.Sources/   # FileCR, 4download, G-MEH, Appstorrent
-```
+---
 
 ## Disclaimer
 
-PluginSnatch is a search and link-resolution tool. It does not host or distribute software. Third-party sources may link to copyrighted material; users are responsible for complying with applicable laws and supporting software developers by purchasing legitimate licenses.
+PluginSnatch is a search tool only. It does **not** host or distribute software.
 
-Investigation logs are saved locally under `%LOCALAPPDATA%\PluginSnatch\logs\`.
+Links come from third-party websites. If you use a plugin regularly, please **support the developer** and buy a legitimate license.
+
+---
 
 ## License
 
-No license specified yet. All rights reserved unless otherwise noted.
+All rights reserved unless otherwise noted.
