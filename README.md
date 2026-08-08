@@ -20,7 +20,7 @@ Built with **WPF**, **.NET 10**, and **WebView2**.
 ## Build & run
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/PluginSnatch.git
+git clone https://github.com/ZynthZWorkZ/PluginSnatch.git
 cd PluginSnatch
 dotnet run --project src/PluginSnatch.App/PluginSnatch.App.csproj
 ```
