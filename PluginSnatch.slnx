@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PluginSnatch.App/PluginSnatch.App.csproj" />
+    <Project Path="src/PluginSnatch.Core/PluginSnatch.Core.csproj" />
+    <Project Path="src/PluginSnatch.Sources/PluginSnatch.Sources.csproj" />
+  </Folder>
+</Solution>

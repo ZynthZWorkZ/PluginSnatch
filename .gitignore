@@ -1,0 +1,50 @@
+## Build
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## IDE
+.vs/
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.rsuser
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## NuGet
+*.nupkg
+**/packages/*
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Logs & local app data
+*.log
+*.tmp
+*.temp
+
+## Debug / investigation artifacts
+filecr-page.html
+*.html.bak
+
+## Publish output (keep source assets only)
+**/win-x64/
+**/win-arm64/
+
+## Cursor / agent (optional local tooling)
+.cursor/
+agent-tools/
+agent-transcripts/
