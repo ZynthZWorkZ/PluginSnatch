@@ -4,6 +4,23 @@ A Windows desktop app for searching audio plugins and software across multiple s
 
 Built with **WPF**, **.NET 10**, and **WebView2**.
 
+## Screenshots
+
+### Multi-source search
+Search one query across FileCR, Appstorrent.ru, 4download.net, and G-MEH — with per-source toggles and combined results.
+
+![Multi-source plugin search](src/PluginSnatch.App/Assets/Main.png)
+
+### Download link resolution
+Expand any result to fetch direct mirrors (torrent, MediaFire, Google Drive, etc.) without opening each site manually.
+
+![Download links for a plugin](src/PluginSnatch.App/Assets/Download.png)
+
+### Site investigator
+Debug sources with the built-in browser, network capture, and session logging.
+
+![Investigator tab with event log](src/PluginSnatch.App/Assets/Investigator.png)
+
 ## Features
 
 - **Multi-source search** — FileCR, Appstorrent.ru, 4download.net, G-MEH
